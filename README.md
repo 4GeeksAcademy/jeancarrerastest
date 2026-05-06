@@ -1,2 +1,2 @@
-# Proyecto amigo artista
+# Proyecto 2
 test
